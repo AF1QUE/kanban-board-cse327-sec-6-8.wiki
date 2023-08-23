@@ -21,11 +21,14 @@ The product scope defines the functionalities and features included in TaskWave,
   - Within each board, users can create multiple lists corresponding to workflow stages.
   - Lists can be named, reordered, and adapted to suit specific workflow needs.
 
-- **Task Card Creation and Management:**
+- **Task Card Creation, Editing, and Management:**
   - Users can create task cards within lists to represent tasks or items.
   - Task cards include titles, descriptions, and optional file attachments.
   - Users can assign task cards to themselves or team members.
   - Task cards support prioritization, categorization, and tagging.
+  - Users have the ability to edit the content of existing task cards, allowing updates and modifications.
+  - Users can also delete task cards, providing the option to remove tasks that are no longer relevant or necessary.
+
 
 - **Task Details and Updates:**
   - Detailed descriptions can be added to task cards for context.
@@ -71,7 +74,7 @@ Users require tools to create and manage boards, lists, and cards. They seek cus
 TaskWave will be accessible via modern web browsers (Chrome, Firefox, Safari, Edge). It will be hosted on a reliable web server with robust security measures.
 
 **10. Constraints:**
-- Development must adhere to timeline constraints.
+- Development must adhere to budget and timeline constraints.
 - Compliance with data protection and privacy regulations is mandatory.
 
 **11. Assumptions:**
