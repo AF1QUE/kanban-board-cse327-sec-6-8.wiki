@@ -10,7 +10,7 @@ Start Time: 9.00 pm
 End Time: 10.50 pm
 
 Decisions
-* Kanban Board (Trello Clone) is the project selected  
+* TaskWave(Trello Clone) is the project selected  
 * Java Script Language is selected for the project
 * Frameworks (frontend): TailwindCSS, DasiyUI, ReactJS, HTML, CSS, JS, Firebase, React DND (edited) 
        Frameworks (Backend): NodeJS, Express, MongoDB, Mongoose
