@@ -71,7 +71,7 @@ Users require tools to create and manage boards, lists, and cards. They seek cus
 TaskWave will be accessible via modern web browsers (Chrome, Firefox, Safari, Edge). It will be hosted on a reliable web server with robust security measures.
 
 **10. Constraints:**
-- Development must adhere to budget and timeline constraints.
+- Development must adhere to timeline constraints.
 - Compliance with data protection and privacy regulations is mandatory.
 
 **11. Assumptions:**
