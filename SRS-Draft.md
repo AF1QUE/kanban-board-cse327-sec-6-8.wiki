@@ -37,8 +37,8 @@ The product scope defines the functionalities and features included in TaskWave,
   - Comments can be posted on task cards for updates and collaboration.
 
 - **Collaboration and Communication:**
-  - Users can collaborate by assigning tasks, adding comments, and sharing files.
-  - Notifications or alerts are sent when users are assigned tasks or mentioned in comments.
+  - While not part of the core scope, TaskWave may consider future enhancements for team collaboration. Users can collaborate by assigning tasks, and adding comments.
+
 
 - **Responsive Design:**
   - The application interface adapts to various screen sizes and devices for optimal usability.
@@ -68,7 +68,7 @@ TaskWave will be a web-based platform accessible via modern browsers. The applic
 - **Organizations:** Project and task management within departments or teams.
 
 **8. User Needs:**
-Users require tools to create and manage boards, lists, and cards. They seek customization options for workflows, task assignment, due dates, and priorities. Users also require seamless communication and real-time progress tracking.
+Users require tools to create and manage boards, lists, and cards. They seek customization options for workflows, task assignments, due dates, and priorities. Users also require seamless communication and real-time progress tracking.
 
 **9. Operating Environment:**
 TaskWave will be accessible via modern web browsers (Chrome, Firefox, Safari, Edge). It will be hosted on a reliable web server with robust security measures.
