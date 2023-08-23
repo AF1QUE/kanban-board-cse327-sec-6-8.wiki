@@ -36,9 +36,6 @@ The product scope defines the functionalities and features included in TaskWave,
   - Drag-and-drop functionality allows task cards to be moved between lists to reflect progress.
   - Comments can be posted on task cards for updates and collaboration.
 
-- **Collaboration and Communication:**
-  - While not part of the core scope, TaskWave may consider future enhancements for team collaboration. Users can collaborate by assigning tasks, and adding comments.
-
 
 - **Responsive Design:**
   - The application interface adapts to various screen sizes and devices for optimal usability.
@@ -48,6 +45,9 @@ The product scope defines the functionalities and features included in TaskWave,
   - Secure user accounts and login credentials are required.
   - User data and task information are stored securely, and data transmission is encrypted.
   - Role-based authorization controls access to boards, lists, and cards.
+
+- **Collaboration and Communication (Out of Scope)**
+  - While not part of the core scope, TaskWave may consider future enhancements for team collaboration. Users can collaborate by assigning tasks, and adding comments.
 
 - **Reporting and Analytics (Out of Scope):**
   - While not part of the core scope, TaskWave may consider future enhancements for reporting, analytics, and data visualization.
