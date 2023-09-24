@@ -14,7 +14,7 @@ Next 2 weeks we will build up our UI, create Use Case diagrams, Class Diagrams, 
 
 * Decision about the Documentation Tool that the Group will use.
 * Decision about the Coding Standard we will use.
-* Decisions about which member will do which tasks
+* Decisions about which architecture design pattern we will use
 
 ***
 # General Items:
