@@ -12,6 +12,13 @@
 
 
 # Abdullah Al Afique
+**SEQUENCE DIAGRAM OF TOGGLE DARK/LIGHT MODE**
 
 ![383744211_326792479899093_8437986606304461462_n](https://github.com/17Shanto/kanban-board-cse327-sec-6-8/assets/46385375/1d92a69d-aa96-4cb0-abc2-a9dc67f23a77)
+
+# Shahporan Shanto 
+**SEQUENCE DIAGRAM OF ASSIGNING TASKS TO MEMBERS**
+
+<img width="694" alt="Shanto" src="https://github.com/17Shanto/kanban-board-cse327-sec-6-8/assets/142107891/f01c97ab-7c29-4516-bb49-c2e5e1fb5e08">
+
 
