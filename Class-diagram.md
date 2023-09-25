@@ -1,1 +1,1 @@
-![class diagram](https://i.ibb.co/tPBxgwJ/CSE327-Class-Diagram-3.jpg)
+![class diagram](https://i.ibb.co/t45c1Fn/CSE327-Class-Diagram-5.jpg)
