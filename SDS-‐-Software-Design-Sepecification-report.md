@@ -1,4 +1,4 @@
-Use Case Diagram
+# Use Case Diagram
 
 
 ![taskWAVE](https://github.com/17Shanto/kanban-board-cse327-sec-6-8/assets/64302022/8eb82955-c7b0-44fc-b2ff-d555c35131b1)
@@ -6,12 +6,13 @@ Use Case Diagram
 
 
 
-Class diagram
+# Class diagram
+
+![CSE327 Class Diagram (5)](https://github.com/17Shanto/kanban-board-cse327-sec-6-8/assets/46385375/fef684d1-8b14-452a-99dd-a1e587755575)
 
 
 
-
-Sequence diagrams (Each team member will do one sequence diagram)
+# Sequence diagrams 
 
 #  Ahnaf Abed Sayor
 
