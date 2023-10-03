@@ -74,5 +74,5 @@ Which member will do which feature is written below:
 |View Tasks Details| AA |
 |Move tasks between lists| AA |
 |View activity log| AO |
-|Toggle Sidebar Visibility| AA |
-|Toggle Dark/Light mode| SS |
+|Toggle Sidebar Visibility| SS |
+|Toggle Dark/Light mode| AA |
