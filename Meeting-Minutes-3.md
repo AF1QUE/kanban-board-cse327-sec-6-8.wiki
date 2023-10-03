@@ -63,3 +63,12 @@ Which member will do which feature is written below:
 |Create Use Case Diagram | AS |
 |Create Use Case Diagram | AS |
 |Create Use Case Diagram | AS |
+|Create Use Case Diagram | AS |
+|Create Use Case Diagram | AS |
+|Create Use Case Diagram | AS |
+|Create Use Case Diagram | AS |
+|Create Use Case Diagram | AS |
+|Create Use Case Diagram | AS |
+|Create Use Case Diagram | AS |
+|Create Use Case Diagram | AS |
+|Create Use Case Diagram | AS |
