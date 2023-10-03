@@ -51,24 +51,28 @@ We have decided that the following features will be present in our project:
 
 # Actions:
 
+Any other Backend related work will be handled by AA and AS
+
+Any other Frontend related work will be handled by SS and AO
+
 Which member will do which feature is written below:
 
-|Action|Allocated team member(s)|
+|Action|Allocated team member|
 |:---:|:---:|
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
-|Create Use Case Diagram | AS |
+|Create Account/ Signup | AO |
+|Login | AO |
+|Create Workspace | AA |
+|Create List| AS |
+|Edit List| AS |
+|Delete List| AS |
+|Create Tasks| AS |
+|Edit Tasks| AS |
+|Delete Tasks| AS |
+|Add Team Members to the Workspace| SS |
+|Remove Team Member From Workspace| SS |
+|Assign Tasks to members| SS |
+|View Tasks Details| AA |
+|Move tasks between lists| AA |
+|View activity log| AO |
+|Toggle Sidebar Visibility| AA |
+|Toggle Dark/Light mode| SS |
