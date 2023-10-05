@@ -62,12 +62,20 @@ Which member will do which feature is written below:
 |Create Account/ Signup | AO |
 |Login | AO |
 |Create Workspace | AA |
-|Create List| AS |
-|Edit List| AS |
-|Delete List| AS |
-|Create Tasks| AS |
-|Edit Tasks| AS |
-|Delete Tasks| AS |
+|Get All Workspaces | AA |
+|Get Workspace by ID | AA |
+|Edit Workspace | AA |
+|Delete Workspace | AA |
+|Create List | AS |
+|Get All Lists | AS |
+|Get List by ID | AS |
+|Edit List | AS |
+|Delete List | AS |
+|Create Tasks | AO |
+|Get All Tasks | AO |
+|Get Task by ID | AO |
+|Edit Tasks | AO |
+|Delete Tasks | AO |
 |Add Team Members to the Workspace| SS |
 |Remove Team Member From Workspace| SS |
 |Assign Tasks to members| SS |
