@@ -1,1 +1,1 @@
-.
+<img width="683" alt="Screenshot 2023-10-29 at 10 59 28 PM" src="https://github.com/AF1QUE/kanban-board-cse327-sec-6-8/assets/142107891/92cec8d3-b115-4c60-bd28-89dc89f4825e">
