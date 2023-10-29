@@ -2,4 +2,4 @@
 
 
 
-![taskWAVE](https://github.com/17Shanto/kanban-board-cse327-sec-6-8/assets/64302022/8eb82955-c7b0-44fc-b2ff-d555c35131b1)
+![last drawio](https://github.com/AF1QUE/kanban-board-cse327-sec-6-8/assets/64302022/4146b6cb-0edc-438c-9a74-e04f2a0c5822)
